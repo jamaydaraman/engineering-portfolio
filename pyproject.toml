@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "numerics"
+version = "0.1.0"
+description = "Numerical methods written from scratch for CFD and aerospace projects"
+requires-python = ">=3.9"
+dependencies = ["numpy", "scipy", "matplotlib"]
+
+[tool.setuptools.packages.find]
+where = ["numerical-methods/python"]
+include = ["numerics*"]

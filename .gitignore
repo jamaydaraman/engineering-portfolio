@@ -1,0 +1,16 @@
+# MATLAB
+*.asv
+*.m~
+slprj/
+*.autosave
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Editors and OS
+.vscode/
+Thumbs.db
+desktop.ini
+.DS_Store
