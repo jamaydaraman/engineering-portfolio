@@ -1,0 +1,11 @@
+# Normalize line endings: stored as LF in the repo, checked out natively on each computer
+* text=auto
+
+# Binary files: never touch line endings
+*.mat binary
+*.fig binary
+*.mlx binary
+*.slx binary
+*.png binary
+*.jpg binary
+*.pdf binary
