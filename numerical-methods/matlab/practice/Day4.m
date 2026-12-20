@@ -1,5 +1,4 @@
 %% Day 4 - RK4 and ode45
-% Needs rk4solve.m (and eulersolve.m once written) in the same folder or on the path.
 clear; clc; close all
 format long
 
